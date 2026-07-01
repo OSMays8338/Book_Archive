@@ -1,0 +1,78 @@
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.csproj.AssemblyReference.cache
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.csproj.CoreCompileInputs.cache
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.exe.config
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.exe
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.pdb
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Buffers.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.IO.Pipelines.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Memory.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Json.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Buffers.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.IO.Pipelines.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Memory.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Json.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\obj\Debug\Personal.3FE0D9EA.Up2Date
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.exe
+C:\Users\mymed\OneDrive - Yuba Community College District\Year 1\Summer Semester 2026\COMSC - 6D\Coding\Midterm\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.pdb
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.exe.config
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.exe
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.pdb
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Buffers.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.IO.Pipelines.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Memory.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Json.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Buffers.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.IO.Pipelines.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Memory.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Json.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.csproj.AssemblyReference.cache
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.csproj.CoreCompileInputs.cache
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\obj\Debug\Personal.3FE0D9EA.Up2Date
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.exe
+C:\Users\mymed\OneDrive\Desktop\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.pdb
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.exe.config
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.exe
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\PersonalLibrary.pdb
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Buffers.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.IO.Pipelines.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Memory.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Json.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Buffers.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.IO.Pipelines.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Memory.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Text.Json.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.csproj.AssemblyReference.cache
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.csproj.CoreCompileInputs.cache
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\obj\Debug\Personal.3FE0D9EA.Up2Date
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.exe
+C:\Users\mymed\OneDrive\Desktop\Books\PersonalLibrary\PersonalLibrary\obj\Debug\PersonalLibrary.pdb

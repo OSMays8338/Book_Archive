@@ -1,0 +1,240 @@
+[
+  {
+    "Title": "Dungeon Crawler Carl",
+    "Author": "Matt Dinniman",
+    "Status": "Read",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 1,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "Carl\u0027s Doomsday Scenario",
+    "Author": "Matt Dinniman",
+    "Status": "Read",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 2,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "The Dungeon Anarchrist\u0027s Cookbook",
+    "Author": "Matt Dinniman",
+    "Status": "Reading",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 3,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "The Gate of the Feral Gods",
+    "Author": "Matt Dinniman",
+    "Status": "Unread",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 4,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "The Butcher\u0027s Masquerade",
+    "Author": "Matt Dinniman",
+    "Status": "Unread",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 5,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "The eye if the Bedlam Bride",
+    "Author": "Matt Dinniman",
+    "Status": "Unread",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 6,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "This Inevitable Ruin",
+    "Author": "Matt Dinniman",
+    "Status": "Unread",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 7,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "A Parade of Horribles",
+    "Author": "Matt Dinniman",
+    "Status": "Unread",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "Dungeon Crawler Carl",
+    "SeriesNumber": 8,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "DCC"
+    ]
+  },
+  {
+    "Title": "The Sword of Shannara",
+    "Author": "Terry Brooks",
+    "Status": "Unread",
+    "IsFavorite": true,
+    "IsInSeries": true,
+    "SeriesName": "The Sword of Shannara",
+    "SeriesNumber": 1,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Google",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Favorites",
+      "Owned"
+    ],
+    "Tags": [
+      "Shannara"
+    ]
+  },
+  {
+    "Title": "The Elfstones of Shannara",
+    "Author": "Terry Brooks",
+    "Status": "Unread",
+    "IsFavorite": false,
+    "IsInSeries": true,
+    "SeriesName": "The Sword of Shannara",
+    "SeriesNumber": 2,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Google",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Owned"
+    ],
+    "Tags": [
+      "Shannara"
+    ]
+  },
+  {
+    "Title": "The Wishsong of Shannara",
+    "Author": "Terry Brooks",
+    "Status": "Unread",
+    "IsFavorite": false,
+    "IsInSeries": true,
+    "SeriesName": "The Sword of Shannara",
+    "SeriesNumber": 3,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Google",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Owned"
+    ],
+    "Tags": [
+      "Shannara"
+    ]
+  },
+  {
+    "Title": "The Alchemyst",
+    "Author": "Michael Scott",
+    "Status": "Unread",
+    "IsFavorite": false,
+    "IsInSeries": true,
+    "SeriesName": "The Secrets of the Immortal Nicholas Flamel",
+    "SeriesNumber": 1,
+    "BookType": "Digital",
+    "PhysicalType": "",
+    "DigitalType": "Kindle",
+    "IsSpecialEdition": false,
+    "Collections": [
+      "Owned"
+    ],
+    "Tags": [
+      "Flamel",
+      "Nicholas"
+    ]
+  }
+]
